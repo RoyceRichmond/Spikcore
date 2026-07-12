@@ -134,3 +134,20 @@ SLOT=0p5x0p5 make librelane-padring
 ## Precheck
 
 To check whether your design is suitable for manufacturing, run the [gf180mcu-precheck](https://github.com/wafer-space/gf180mcu-precheck) with your layout.
+
+
+
+## Modifications
+
+Modify the `slot_defines.svh` on lines 43-45
+
+```
+define NUM_INPUT_PADS 4
+define NUM_BIDIR_PADS 46
+define NUM_ANALOG_PADS 4
+```
+
+Default number on analog pads is 4, this can be changed to 46 and the number of bidirectional can remain the same, this is because the definition and usage of this ports are on the file `slot_1x0p5.yaml` the instantiation of the pads follows the number of available nets and pads.
+
+
+This scripts are in the folder `/src`
