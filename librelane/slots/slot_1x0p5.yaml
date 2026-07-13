@@ -99,6 +99,6 @@ PAD_WEST: [
     "analog\\[1\\].pad",
     "analog\\[0\\].pad",
     
-    "dvss_pads\\[6\\].pad",
-    "dvdd_pads\\[6\\].pad"
+    "vss_pads\\[1\\].pad",
+    "vdd_pads\\[1\\].pad"
 ]
