@@ -7,8 +7,23 @@ VERILOG_DEFINES: ["SLOT_1X0P5"]
 
 # Specify the pad instances for the padring
 PAD_SOUTH: [
+    "dvss_pads\\[0\\].pad",
+    "dvdd_pads\\[0\\].pad",
+
     clk_pad,
     rst_n_pad,
+
+    "inputs\\[0\\].pad", #spikcore clk
+    "inputs\\[1\\].pad", #spikcore din
+    "inputs\\[2\\].pad", #spikcore en
+    "inputs\\[3\\].pad", #spikcore TG clk
+    "inputs\\[4\\].pad", #conv din[0]
+
+    "analog\\[39\\].pad",
+    "analog\\[38\\].pad",
+    "analog\\[37\\].pad",
+    "analog\\[36\\].pad",
+
     "bidir\\[0\\].pad",
     "bidir\\[1\\].pad",
     "bidir\\[2\\].pad",
@@ -18,23 +33,11 @@ PAD_SOUTH: [
     "bidir\\[6\\].pad",
     "bidir\\[7\\].pad",
     "bidir\\[8\\].pad",
-    "bidir\\[9\\].pad",
-
-    "dvss_pads\\[0\\].pad",
-    "dvdd_pads\\[0\\].pad",
-
-    "bidir\\[10\\].pad",
-    "bidir\\[11\\].pad",
-    "bidir\\[12\\].pad",
-    "bidir\\[13\\].pad",
 
     "dvss_pads\\[1\\].pad",
-    "dvdd_pads\\[1\\].pad",
+    "dvdd_pads\\[1\\].pad"
     
-    "analog\\[39\\].pad",
-    "analog\\[38\\].pad",
-    "analog\\[37\\].pad",
-    "analog\\[36\\].pad"
+
 ]
 
 PAD_EAST: [

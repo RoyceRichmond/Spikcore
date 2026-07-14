@@ -40,8 +40,8 @@
 `define NUM_VSS_PADS 2
 
 // Signal pads
-`define NUM_INPUT_PADS 4
-`define NUM_BIDIR_PADS 14
+`define NUM_INPUT_PADS 6
+`define NUM_BIDIR_PADS 9
 `define NUM_ANALOG_PADS 40
 
 `endif
